@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MD LABIB AMAN</title>
+  <meta name="description" content="Personal page of MD LABIB AMAN — Student, HSC ’27. Still unbothered." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#030712" />
+  <meta property="og:title" content="MD LABIB AMAN" />
+  <meta property="og:description" content="Mocked for the weight, called a failure — still unbothered." />
+  <meta property="og:type" content="profile" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-lang="both">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Atmospheric Claw-Slash Background (original dark-blue beast motif) -->
+  <div class="bg-emblem-layer" aria-hidden="true">
+    <svg class="claw-bg" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="clawGradMain" x1="0" y1="0" x2="0.2" y2="1">
+          <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55" />
+          <stop offset="48%" stop-color="#2563eb" stop-opacity="0.32" />
+          <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+        </linearGradient>
+        <linearGradient id="clawGradSoft" x1="0" y1="0" x2="0.1" y2="1">
+          <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.4" />
+          <stop offset="60%" stop-color="#1d4ed8" stop-opacity="0.16" />
+          <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+        </linearGradient>
+        <filter id="clawBlur" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="14" />
+        </filter>
+      </defs>
+      <!-- Soft blue ambient glow behind the slashes -->
+      <ellipse cx="430" cy="360" rx="260" ry="280" fill="#1d4ed8" opacity="0.14" filter="url(#clawBlur)" />
+      <!-- Three original jagged energy claw slashes -->
+      <path d="M236 78 C210 102, 232 140, 224 186 C214 242, 186 290, 206 382 C226 474, 240 562, 208 692 L222 710 C272 586, 266 472, 250 370 C236 286, 266 226, 276 164 C282 126, 294 98, 272 74 Z" fill="url(#clawGradSoft)" />
+      <path d="M388 42 C356 76, 378 134, 368 192 C356 264, 326 322, 344 430 C362 538, 372 628, 340 756 L356 774 C410 644, 412 526, 396 410 C384 316, 418 248, 428 176 C434 128, 452 84, 422 40 Z" fill="url(#clawGradMain)" />
+      <path d="M542 96 C518 122, 536 168, 528 214 C518 272, 496 318, 514 406 C530 486, 540 566, 514 674 L528 690 C574 584, 574 484, 558 394 C544 316, 574 260, 582 200 C588 158, 602 122, 574 92 Z" fill="url(#clawGradSoft)" />
+      <!-- Sharp diagonal energy tear streaks -->
+      <path d="M298 180 L314 148 L302 252 Z" fill="#38bdf8" opacity="0.22" />
+      <path d="M462 214 L484 172 L468 308 Z" fill="#60a5fa" opacity="0.22" />
+      <path d="M188 418 L200 374 L208 468 Z" fill="#38bdf8" opacity="0.16" />
+    </svg>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandLink" aria-label="MD Labib Aman home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M9 5c-1.4 3.4-.3 7.2-.9 11-.6 3.5.3 7.1-1.3 11.2 2.4-3.3 3.4-7.1 3.7-11.2.2-3.7 1.3-7.3.6-11H9Z" fill="currentColor" opacity="0.82"/>
+            <path d="M16 3c-1.6 4.1-.4 8.5-1.1 13-.6 4.1.4 8.3-1.4 13.2 2.8-3.9 3.9-8.3 4.2-13.2.3-4.3 1.5-8.6.6-13H16Z" fill="#38bdf8"/>
+            <path d="M23 6c-1.3 3.2-.2 6.8-.8 10.4-.5 3.3.3 6.7-1.1 10.6 2.2-3.1 3.2-6.7 3.4-10.6.2-3.5 1.2-6.9.5-10.4H23Z" fill="currentColor" opacity="0.82"/>
+          </svg>
+        </span>
+        <span class="brand-name">MD LABIB AMAN</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#about" class="nav-link" data-i18n="navAbout">About</a>
+          <a href="#connect" class="nav-link" data-i18n="navConnect">Connect</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-set-lang="en" id="btnLangEn">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="bn" id="btnLangBn">বাংলা</button>
+          <button type="button" class="lang-btn active" data-set-lang="both" id="btnLangBoth">Both</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow" data-i18n="heroMeta">Student · HSC ’27 · Bangladesh</p>
+          <h1 class="hero-title">MD LABIB AMAN</h1>
+
+          <div class="quote-stack">
+            <blockquote class="quote quote-en">
+              “Mocked for the weight, called a failure — still unbothered.”
+            </blockquote>
+            <blockquote class="quote quote-bn" lang="bn">
+              “ওজন নিয়ে হাসাহাসি করেছে, ব্যর্থ বলে ডেকেছে — তবুও নির্বিকার।”
+            </blockquote>
+          </div>
+
+          <div class="hero-actions">
+            <a href="https://www.facebook.com/thelabibaman" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="heroFbBtn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V22h3.4Z"/>
+              </svg>
+              <span>Facebook</span>
+            </a>
+
+            <a href="https://www.instagram.com/labii1b?knvt=bDl2OTIwM2h1bmZq" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="heroIgBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+              <span>Instagram</span>
+            </a>
+
+            <button type="button" class="btn btn-ghost" id="shareBtn" aria-label="Copy website link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+              <span data-i18n="shareBtn">Copy Link</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <button type="button" class="cover-card" id="openCoverBtn" aria-label="View full cover image">
+            <img src="assets/cover.jpg" alt="Black and white silhouette photo standing in an open field" />
+            <span class="cover-caption">
+              <span class="cover-label" data-i18n="coverTag">Still unbothered</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="aboutKicker">01 · ABOUT</span>
+          <h2 class="section-title" data-i18n="aboutTitle">Keep it simple, stay focused</h2>
+        </div>
+
+        <div class="bio-block reveal">
+          <p class="bio-text bio-en">
+            I’m <strong>MD Labib Aman</strong>, a student from Bangladesh currently in my HSC (Batch 27) chapter. People talk, judge, and label — I stay calm, keep my circle small, and move forward quietly at my own pace.
+          </p>
+          <p class="bio-text bio-bn" lang="bn">
+            আমি <strong>মোঃ লাবিব আমান</strong>, বর্তমানে এইচএসসি (ব্যাচ ২৭)-এর একজন ছাত্র। মানুষ অনেক কথাই বলে ও বিচার করে—আমি শান্ত থেকে, নিজের মতো করে নীরবে সামনে এগিয়ে চলি।
+          </p>
+        </div>
+
+        <dl class="highlights-row reveal">
+          <div class="highlight-item">
+            <dt data-i18n="hlStatusLabel">Current Chapter</dt>
+            <dd data-i18n="hlStatusValue">Student · HSC ’27</dd>
+          </div>
+          <div class="highlight-item">
+            <dt data-i18n="hlRegionLabel">Country</dt>
+            <dd data-i18n="hlRegionValue">Bangladesh</dd>
+          </div>
+          <div class="highlight-item">
+            <dt data-i18n="hlMindsetLabel">Mindset</dt>
+            <dd data-i18n="hlMindsetValue">Still unbothered</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Connect -->
+    <section class="section section-alt" id="connect">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="connectKicker">02 · CONNECT</span>
+          <h2 class="section-title" data-i18n="connectTitle">Say hello safely</h2>
+          <p class="section-sub" data-i18n="connectSub">
+            Reach out via direct message on Facebook or Instagram.
+          </p>
+        </div>
+
+        <div class="connect-grid">
+          <a href="https://www.facebook.com/thelabibaman" target="_blank" rel="noopener noreferrer" class="connect-card reveal" id="cardFb">
+            <span class="connect-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V22h3.4Z"/>
+              </svg>
+            </span>
+            <span class="connect-info">
+              <span class="connect-title">Facebook</span>
+              <span class="connect-url">facebook.com/thelabibaman</span>
+            </span>
+            <span class="connect-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+              </svg>
+            </span>
+          </a>
+
+          <a href="https://www.instagram.com/labii1b?knvt=bDl2OTIwM2h1bmZq" target="_blank" rel="noopener noreferrer" class="connect-card reveal" id="cardIg">
+            <span class="connect-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </span>
+            <span class="connect-info">
+              <span class="connect-title">Instagram</span>
+              <span class="connect-url">instagram.com/labii1b</span>
+            </span>
+            <span class="connect-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <p class="privacy-note reveal" data-i18n="privacyNote">
+          For privacy, phone numbers, home addresses, and school details are not listed publicly on this page.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-copy" data-i18n="footerText">© 2026 MD LABIB AMAN</span>
+      <div class="footer-actions">
+        <button type="button" class="footer-link-btn" id="footerCopyBtn" data-i18n="shareBtn">Copy Link</button>
+        <a href="#top" class="back-top" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m18 15-6-6-6 6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <div class="lightbox-backdrop" id="lbBackdrop"></div>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+      </svg>
+    </button>
+    <figure class="lb-figure">
+      <img src="assets/cover.jpg" alt="Black and white silhouette photo standing in an open field" id="lbImg" />
+    </figure>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
